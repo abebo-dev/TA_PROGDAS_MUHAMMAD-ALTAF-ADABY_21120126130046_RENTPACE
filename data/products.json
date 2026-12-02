@@ -1,0 +1,114 @@
+[
+    {
+        "id": "P001",
+        "nama": "Asics Metaspeed Sky Tokyo",
+        "merek": "Asics",
+        "kategori": "Running Shoes",
+        "harga": 60000,
+        "foto": "asics-metaspeed-sky-tokyo.jpg",
+        "ukuran": {
+            "39": 2,
+            "40": 1,
+            "41": 2,
+            "42": 2
+        }
+    },
+    {
+        "id": "P002",
+        "nama": "Adidas Adizero Adios Pro 3",
+        "merek": "Adidas",
+        "kategori": "Running Shoes",
+        "harga": 60000,
+        "foto": "adidas-adizero-adios-pro-3.jpg",
+        "ukuran": {
+            "39": 2,
+            "40": 2,
+            "41": 2,
+            "42": 2
+        }
+    },
+    {
+        "id": "P003",
+        "nama": "Nike Mercurial Vapor 15",
+        "merek": "Nike",
+        "kategori": "Soccer Shoes",
+        "harga": 45000,
+        "foto": "nike-mercurial-vapor-15.jpg",
+        "ukuran": {
+            "39": 2,
+            "40": 2,
+            "41": 2,
+            "42": 2
+        }
+    },
+    {
+        "id": "P004",
+        "nama": "Adidas Predator Accuracy",
+        "merek": "Adidas",
+        "kategori": "Soccer Shoes",
+        "harga": 50000,
+        "foto": "adidas-predator-accuracy.jpg",
+        "ukuran": {
+            "39": 2,
+            "40": 2,
+            "41": 2,
+            "42": 2
+        }
+    },
+    {
+        "id": "P005",
+        "nama": "Nike Lunar Gato II",
+        "merek": "Nike",
+        "kategori": "Indoor Soccer Shoes",
+        "harga": 45000,
+        "foto": "nike-lunar-gato-ii.jpg",
+        "ukuran": {
+            "39": 2,
+            "40": 2,
+            "41": 2,
+            "42": 2
+        }
+    },
+    {
+        "id": "P006",
+        "nama": "Joma Top Flex Rebound",
+        "merek": "Joma",
+        "kategori": "Indoor Soccer Shoes",
+        "harga": 40000,
+        "foto": "joma-top-flex-rebound.jpg",
+        "ukuran": {
+            "39": 2,
+            "40": 2,
+            "41": 2,
+            "42": 2
+        }
+    },
+    {
+        "id": "P007",
+        "nama": "Nike LeBron Witness 8",
+        "merek": "Nike",
+        "kategori": "Basketball Shoes",
+        "harga": 55000,
+        "foto": "nike-lebron-witness-8.jpg",
+        "ukuran": {
+            "39": 2,
+            "40": 2,
+            "41": 2,
+            "42": 2
+        }
+    },
+    {
+        "id": "P008",
+        "nama": "Under Armour Curry Flow 11",
+        "merek": "Under Armour",
+        "kategori": "Basketball Shoes",
+        "harga": 50000,
+        "foto": "under-armour-curry-flow-11.jpg",
+        "ukuran": {
+            "39": 2,
+            "40": 2,
+            "41": 2,
+            "42": 2
+        }
+    }
+]
